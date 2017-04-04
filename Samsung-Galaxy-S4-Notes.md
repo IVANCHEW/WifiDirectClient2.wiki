@@ -10,7 +10,7 @@ No buffered stream was used, and data packets were written directly onto the soc
 
 ### VIDEO
 
-The available frame rates is from 7 fps to 120 fps (These are values returned when the .getSupportedPreviewFpsRange(). I have not tested anything beyond 30 fps. For a smooth visual experience, a frame rate of above 15 fps should be used.
+The available frame rates is from 7 fps to 120 fps (These are values returned when the .getSupportedPreviewFpsRange()). I have not tested anything beyond 30 fps. For a smooth visual experience, a frame rate of above 15 fps should be used.
 
 The following resolutions are available:
 1. 1920 x 1080
