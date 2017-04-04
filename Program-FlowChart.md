@@ -14,4 +14,4 @@ The data is transmitted using the Java Socket API. The first data packet informs
 
 Because the threads are not synchronised, I use a data Management class to store and retrieve data, as well as to keep track of when data can be retrieved and transmitted.
 
-![](https://ivanchewproject.files.wordpress.com/2017/03/wifi-client-framework.png?w=739)
+![](https://ivanchewproject.files.wordpress.com/2017/04/wifi-client-framework.png)
