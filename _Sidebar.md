@@ -1,5 +1,7 @@
 Application:
 
+[Instructions on Use](https://github.com/IVANCHEW/WifiDirectClient2/wiki/Instructions-on-Use)
+
 [Program Flow Chart](https://github.com/IVANCHEW/WifiDirectClient2/wiki/Program-FlowChart)
 
 [Performance Test](https://github.com/IVANCHEW/WifiDirectClient2/wiki/Performance-Test)
